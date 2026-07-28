@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Internal planning doc, not part of the shipped project
+Project-1-Revenue-Leakage-Engine.md
+
+# Large/regeneratable intermediates -- not the deliverable, keep out of git
+data/
+revenue_leakage.db
+contracts/*.pdf
+contracts/ground_truth.json
+
+# recovery_model.xlsx, figures/*.png, and deck.pdf ARE the deliverables -- tracked on purpose
+# so a recruiter can see the actual output without running the pipeline.
